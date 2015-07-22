@@ -8,7 +8,7 @@ The hack day is a chance for all of us to work together to make the space a litt
 
 Please add your project ideas below by copying the template:
 
-#### &lgt;Project Name&gt;
-* Name: &lgt;your name&gt;
-* Project description: &lgt;description&gt;
-* Needs: &lgt;do you need any materials, people with skills, money for the project&gt;
+#### &lt;Project Name&gt;
+* Name: &lt;your name&gt;
+* Project description: &lt;description&gt;
+* Needs: &lt;do you need any materials, people with skills, money for the project&gt;
