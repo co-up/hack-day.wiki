@@ -21,6 +21,10 @@ Your co.up-team!
 * Project description: &lt;Grey autumn & winter day are comings soon. Time to bring colors into the game.&gt;
 * Needs: &lt;The ideas was to paint some walls and set some highlights by adding pictures on the wall. Ideas and helping hands are welcome at any time.&gt;
 
+#### &lt;**raise 5th floor drinks fridge**&gt;
+* Name: &lt;Alex&gt;
+* Project description: &lt;We all are not getting younger and getting lazy from time to time. So the idea came up to raise up the drinks fridge at the 5th floor to make it easier for everyone to grap a refreshing drink. So we step up for the pros, who have an great idea how to built a stabile table or shelves underneath.&gt;
+
 ---
 Please add your project ideas below by copying the template:
 
