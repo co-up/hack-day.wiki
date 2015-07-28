@@ -1,6 +1,6 @@
-Welcome to the hack day wiki!
+# Welcome to the hack day wiki!
 
-It has almost become a beloved tradition. Once in a while we get co.up a fresh make over to make you feel home and productive. Time has come again: **The next coworking hack day takes place on September 11/12 2015. **
+It has almost become a beloved tradition. Once in a while we get co.up a fresh make over to make you feel home and productive. Time has come again: **The next coworking hack day takes place on September 11/12 2015.**
 
 The hack day is a chance for all of us to work together to make the space a little better for everyone in it.
 Find here first ideas and feel free to add yours.
