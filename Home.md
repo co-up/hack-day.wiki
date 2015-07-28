@@ -11,12 +11,17 @@ Your co.up-team!
 
 ### Project
 
-#### &lt;**shine bright - new lighting**&gt;
+#### &lt;**shine bright like a diamond - new lighting**&gt;
 * Name: &lt;Thilo & Conny&gt;
 * Project description: &lt;co.up needs to be lightend up. New LED lights shell brighten up the rooms.&gt;
 * Needs: &lt;We are looking for helping hands, which like to work with wood, LED lights, soldering irons and more. We will bring the material. You only need to bring your talent.&gt;
 
+#### &lt;**colour up your life**&gt;
+* Name: &lt;Alex&gt;
+* Project description: &lt;Grey autumn & winter day are comings soon. Time to bring colors into the game.&gt;
+* Needs: &lt;The ideas was to paint some walls and set some highlights by adding pictures on the wall. Ideas and helping hands are welcome at any time.&gt;
 
+---
 Please add your project ideas below by copying the template:
 
 #### &lt;Project Name&gt;
