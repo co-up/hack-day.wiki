@@ -11,20 +11,22 @@ Your co.up-team!
 
 ### Project
 
-#### &lt;**shine bright like a diamond - new lighting**&gt;
-* Name: &lt;Thilo & Conny&gt;
-* Project description: &lt;co.up needs to be lightend up. New LED lights shell brighten up the rooms.&gt;
-* Needs: &lt;We are looking for helping hands, which like to work with wood, LED lights, soldering irons and more. We will bring the material. You only need to bring your talent.&gt;
+#### shine bright like a diamond - new lighting
+* Name: Thilo & Conny
+* Project description: co.up needs to be lightened up. New LED lights shall brighten up the rooms.
+* Needs: We are looking for helping hands, which like to work with wood, LED lights, soldering irons and more. We will bring the material. You only need to bring your talent.
 
-#### &lt;**colour up your life**&gt;
-* Name: &lt;Alex&gt;
-* Project description: &lt;Grey autumn & winter day are comings soon. Time to bring colors into the game.&gt;
-* Needs: &lt;The ideas was to paint some walls and set some highlights by adding pictures on the wall. Ideas and helping hands are welcome at any time.&gt;
+#### raise 5th floor drinks fridge
+* Name: Aleks
+* Project description: We all are not getting younger and getting lazy from time to time. So the idea came up to raise up the drinks fridge at the 5th floor to make it easier for everyone to grab a refreshing drink. So we turn to the pros, who have a great idea how to build a stabile table or shelves underneath.
 
-#### &lt;**raise 5th floor drinks fridge**&gt;
-* Name: &lt;Alex&gt;
-* Project description: &lt;We all are not getting younger and getting lazy from time to time. So the idea came up to raise up the drinks fridge at the 5th floor to make it easier for everyone to grap a refreshing drink. So we step up for the pros, who have an great idea how to built a stabile table or shelves underneath.&gt;
+### sitting combs
 
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/langalex/19488285744/" title="IMG_5684"><img src="https://farm1.staticflickr.com/329/19488285744_09b3583556_k.jpg" width="204" height="140" alt="IMG_5684"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+* Name: Alex
+* Project description: Build 2 combs out of wood that people could sit in, either to relax or for calls.
+* Needs: helping hands. I'll bring materials.
 ---
 Please add your project ideas below by copying the template:
 
