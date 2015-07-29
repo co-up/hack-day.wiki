@@ -27,6 +27,7 @@ Your co.up-team!
 * Name: Alex
 * Project description: Build 2 combs out of wood that people could sit in, either to relax or for calls.
 * Needs: helping hands. I'll bring materials.
+
 ---
 Please add your project ideas below by copying the template:
 
