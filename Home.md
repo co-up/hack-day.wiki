@@ -34,6 +34,12 @@ Your co.up-team!
 * Project description: Well, everybody once in while has to use the bathroom. We thought, when something is babbling here, maybe it could be the sound of some nice music or sound pieces from nature like birds singing or the sound of the ocean. Also any other ideas are welcome to make the bathrooms a private zone where everybody feels comfortable at.
 * Needs: people, who are familiar with musikon or others, groundbreakings ideas and a plan for a simple realisation.
 
+### attaching projector to ceiling in the 5th floor
+
+* Name: tba.
+* Project description: Like installed in the 3th floor already, we thought it could make things easier to do same at the 5th floor, too.
+* Needs: helpings hand with an strong drilling maschine, who are not afraid of drilling holes in the ceiling.
+
 ---
 Please add your project ideas below by copying the template:
 
