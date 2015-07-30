@@ -33,6 +33,7 @@ Your co.up-team!
 * Name: tba.
 * Project description: Well, everybody once in while has to use the bathroom. We thought, when something is babbling here, maybe it could be the sound of some nice music or sound pieces from nature like birds singing or the sound of the ocean. Also any other ideas are welcome to make the bathrooms a private zone where everybody feels comfortable at.
 * Needs: people, who are familiar with musikon or others, groundbreakings ideas and a plan for a simple realisation.
+
 ---
 Please add your project ideas below by copying the template:
 
