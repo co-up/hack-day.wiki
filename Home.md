@@ -18,9 +18,10 @@ Your co.up-team!
 
 #### raise 5th floor drinks fridge
 * Name: Aleks
-* Project description: We all are not getting younger and getting lazy from time to time. So the idea came up to raise up the drinks fridge at the 5th floor to make it easier for everyone to grab a refreshing drink. So we turn to the pros, who have a great idea how to build a stabile table or shelves underneath.
+* Project description: We all are not getting younger and getting lazy from time to time. So the idea came up to raise up the drinks fridge at the 5th floor to make it easier for everyone to grab a refreshing drink.
+* Needs: ideas how to build a table or shelve that can support the fridge
 
-### sitting combs
+#### sitting combs
 
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/langalex/19488285744/" title="IMG_5684"><img src="https://farm1.staticflickr.com/329/19488285744_09b3583556_k.jpg" width="204" height="140" alt="IMG_5684"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
@@ -28,19 +29,19 @@ Your co.up-team!
 * Project description: Build 2 combs out of wood that people could sit in, either to relax or for calls.
 * Needs: helping hands. I'll bring materials.
 
-### bathroom sound isolation
+#### bathroom sound isolation
 
 * Name: tba.
 * Project description: Well, everybody once in while has to use the bathroom. We thought, when something is babbling here, maybe it could be the sound of some nice music or sound pieces from nature like birds singing or the sound of the ocean. Also any other ideas are welcome to make the bathrooms a private zone where everybody feels comfortable at.
 * Needs: people, who are familiar with musikon or others, groundbreakings ideas and a plan for a simple realisation.
 
-### attaching projector to ceiling in the 5th floor
+#### attaching projector to ceiling in the 5th floor
 
 * Name: tba.
 * Project description: Like installed in the 3th floor already, we thought it could make things easier to do same at the 5th floor, too.
-* Needs: helpings hand with an strong drilling maschine, who are not afraid of drilling holes in the ceiling.
+* Needs: helpings hand with a strong drilling machine, people who are not afraid of drilling holes in the ceiling.
 
-### standing desk
+#### standing desk
 
 * name: alex
 * Project description: I bought a standing desk a while ago, it's parts are in the upper meeting room. Time to assemble it.
