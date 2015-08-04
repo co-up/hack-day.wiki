@@ -40,6 +40,12 @@ Your co.up-team!
 * Project description: Like installed in the 3th floor already, we thought it could make things easier to do same at the 5th floor, too.
 * Needs: helpings hand with an strong drilling maschine, who are not afraid of drilling holes in the ceiling.
 
+### standing desk
+
+* name: alex
+* Project description: I bought a standing desk a while ago, it's parts are in the upper meeting room. Time to assemble it.
+* Needs: sand paper, time.
+
 ---
 Please add your project ideas below by copying the template:
 
