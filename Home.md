@@ -15,6 +15,7 @@ Your co.up-team!
 * Name: Thilo & Conny
 * Project description: co.up needs to be lightened up. New LED lights shall brighten up the rooms.
 * Needs: We are looking for helping hands, which like to work with wood, LED lights, soldering irons and more. We will bring the material. You only need to bring your talent.
+* Has: Phillip (@viirus) has 4 or 5 ESP2866 wifi modules that he will bring. Can be used standalone (with 1 or 2 GPIOs) or with an arduino. http://www.esp8266.com
 
 #### raise 5th floor drinks fridge
 * Name: Aleks
