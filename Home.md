@@ -63,6 +63,7 @@ Your co.up-team!
 * Name: tba
 * Project description: sticking coworkers' restaurant recommendations on the fridge
 * Needs: people knowing where to eat around co.up and who take pictures of the places to go
+
 ---
 Please add your project ideas below by copying the template:
 
