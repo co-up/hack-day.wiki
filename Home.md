@@ -48,7 +48,7 @@ Your co.up-team!
 * Project description: I bought a standing desk a while ago, it's parts are in the upper meeting room. Time to assemble it.
 * Needs: sand paper, time.
 
-#### Refurbish lounge blackboard & make it a bette infromation board
+#### Refurbish lounge blackboard & make it a better information board
 
 * name: Silvia, ...
 * Project description: sand and repaint the blackboard in the lounge - it's not very smooth right now and the magnetism needs to become stronger. We can provide a sanding machine and the paint.
