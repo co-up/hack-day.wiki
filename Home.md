@@ -56,8 +56,8 @@ Your co.up-team!
 
 #### coworkers' "wall of fame" 
 * Name: Silvia, ...
-* Project description: um das Kennenlernen und den gegenseitigen Austausch der coworker zu fördern wollen wir gerne (Polaroid-ähnliche)Fotos von den coworkern machen und diese mit einem Kurzprofil (Name, Where from, About) an einer Wand anbringen. 
-* Needs: Fotos der coworker zum Hackday mit Kurzprofil und [Polarframes](http://www.amazon.de/Doiy-DYPOLAFCO-Polaframes-Magnetische-Bilderrahmen/dp/B00D8DEUCK/ref=pd_sim_sbs_201_1?ie=UTF8&refRID=1WRD0VNG3597J3Y5A32A) oder alternativ eine [Sofortbildkamera](http://www.amazon.de/Fujifilm-Instax-Sofortbildkamera-Objektiv-Gruppen/dp/B002NUP0D2/ref=sr_1_1?s=photo&ie=UTF8&qid=1440015703&sr=1-1&keywords=Polaroid) oder einen [Fotodrucker](http://www.amazon.de/Canon-Selphy-Mobiler-Fotodrucker-Display/dp/B00HQC0H6C/ref=sr_1_2?s=computers&ie=UTF8&qid=1440015124&sr=1-2&keywords=Polaroid) besorgen; eine Person, die ein Foto von neuen coworkern macht; Magnete und vielleicht auch eine [Weltkarte](http://www.lanakk.com/leinwandbilder/leinwand-bild-weltkarte-oldstyle.html) 
+* Project description: in order to make it easier to get to know each other vwe like to take (Polaroid-like)pictures of the coworkers with a short profile (name, where from, about) and stick them on a "wall of fame" 
+* Needs: colletc pictures of the coworkers we can use on the Hackday with a short profile and [Polarframes](http://www.amazon.de/Doiy-DYPOLAFCO-Polaframes-Magnetische-Bilderrahmen/dp/B00D8DEUCK/ref=pd_sim_sbs_201_1?ie=UTF8&refRID=1WRD0VNG3597J3Y5A32A) or alternatively a [Sofortbildkamera](http://www.amazon.de/Fujifilm-Instax-Sofortbildkamera-Objektiv-Gruppen/dp/B002NUP0D2/ref=sr_1_1?s=photo&ie=UTF8&qid=1440015703&sr=1-1&keywords=Polaroid) or a [photoprinter](http://www.amazon.de/Canon-Selphy-Mobiler-Fotodrucker-Display/dp/B00HQC0H6C/ref=sr_1_2?s=computers&ie=UTF8&qid=1440015124&sr=1-2&keywords=Polaroid); a persone who takes a picture of a new coworker; magnets and maybe a [world map](http://www.lanakk.com/leinwandbilder/leinwand-bild-weltkarte-oldstyle.html) 
 
 #### "Hungry? Here is where to eat"
 * Name: tba
