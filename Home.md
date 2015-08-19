@@ -61,7 +61,7 @@ Your co.up-team!
 
 #### "Hungry? Here is where to eat"
 * Name: tba
-* Project description: sticking coworkers' restaurant recommendations on the fridge
+* Project description: sharing coworkers' restaurant recommendations on the fridge
 * Needs: people knowing where to eat around co.up and who take pictures of the places to go
 
 ---
