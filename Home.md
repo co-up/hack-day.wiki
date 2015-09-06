@@ -22,7 +22,7 @@ Your co.up-team!
 * Project description: We all are not getting younger and getting lazy from time to time. So the idea came up to raise up the drinks fridge at the 5th floor to make it easier for everyone to grab a refreshing drink.
 * Needs: ideas how to build a table or shelve that can support the fridge
 
-#### sitting combs
+#### [[sitting combs]]
 
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/langalex/19488285744/" title="IMG_5684"><img src="https://farm1.staticflickr.com/329/19488285744_09b3583556_k.jpg" width="204" height="140" alt="IMG_5684"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
