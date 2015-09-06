@@ -27,8 +27,8 @@ Your co.up-team!
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/langalex/19488285744/" title="IMG_5684"><img src="https://farm1.staticflickr.com/329/19488285744_09b3583556_k.jpg" width="204" height="140" alt="IMG_5684"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 * Name: Alex
-* Project description: Build 2 combs out of wood that people could sit in, either to relax or for calls.
-* Needs: helping hands. I'll bring materials.
+* Project description: Build 1 or 2 combs out of wood that people could sit in, either to relax or for calls.
+* Needs: helping hands. decoration. I'll bring materials.
 
 #### bathroom sound isolation
 
