@@ -64,6 +64,15 @@ Your co.up-team!
 * Project description: sharing coworkers' restaurant recommendations on the fridge
 * Needs: people knowing where to eat around co.up and who take pictures of the places to go
 
+#### Standup Desks
+* Name: Adam
+* Project description: The idea is to mount some wall rails into which one or two shelves (one 50cm deep for a laptop, the other 30cm deep for a monitor) can be hooked. This way, standup desks aren't a permanent feature of the space, as the shelves can be removed. There could be several wall rails dotted around the space and a place to store the shelves.
+* Needs:
+  * [Brackets](http://www.obi.de/decom/product/Einlochtraeger_Weiss_500_mm/6359939)
+  * [Rails](http://www.obi.de/decom/product/Wandschiene_Silber_50_cm/7099005)
+  * [Shelves](http://www.obi.de/decom/product/Leimholz_Fichte_80_cm_x_30_cm_x_1%2C8_cm/4699591)
+  * Screws, Wallplugs, Tools
+
 ---
 Please add your project ideas below by copying the template:
 
