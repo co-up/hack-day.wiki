@@ -22,14 +22,6 @@ Your co.up-team!
 * Project description: We all are not getting younger and getting lazy from time to time. So the idea came up to raise up the drinks fridge at the 5th floor to make it easier for everyone to grab a refreshing drink.
 * Needs: ideas how to build a table or shelve that can support the fridge
 
-#### [[sitting combs]]
-
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/langalex/19488285744/" title="IMG_5684"><img src="https://farm1.staticflickr.com/329/19488285744_09b3583556_k.jpg" width="204" height="140" alt="IMG_5684"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-
-* Name: Alex
-* Project description: Build 1 or 2 combs out of wood that people could sit in, either to relax or for calls.
-* Needs: helping hands. decoration. I'll bring materials.
-
 #### bathroom sound isolation
 
 * Name: tba.
@@ -72,6 +64,11 @@ Your co.up-team!
   * [Rails](http://www.obi.de/decom/product/Wandschiene_Silber_50_cm/7099005)
   * [Shelves](http://www.obi.de/decom/product/Leimholz_Fichte_80_cm_x_30_cm_x_1%2C8_cm/4699591)
   * Screws, Wallplugs, Tools
+
+#### wifi/sound hardware mounts
+* Name: alex lang
+* Project description: on both floors, we have a whole lot of sound and network hardware. most of it is stuffed into the fuse cabinet or a shelf. i want to create custom, wall mounted cases where each piece of hardware has its dedicated, fixed place.
+* Needs: helping hands. i'll bring materials.
 
 ---
 Please add your project ideas below by copying the template:
