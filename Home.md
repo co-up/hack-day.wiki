@@ -70,6 +70,11 @@ Your co.up-team!
 * Project description: on both floors, we have a whole lot of sound and network hardware. most of it is stuffed into the fuse cabinet or a shelf. i want to create custom, wall mounted cases where each piece of hardware has its dedicated, fixed place.
 * Needs: helping hands. i'll bring materials.
 
+#### geometrical origami
+* Name: lukas rieder
+* Project description: Folding origami, learning about modular origami and easy origami for kids. For quite some time now I wanted to spend some time learning modular geometrical origami figures. They look really neat and can be used for decorative purposes.
+* Needs: Some space on a table. I'll bring some colourful folding papers. I source my instructions online.
+
 ---
 Please add your project ideas below by copying the template:
 
