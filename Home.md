@@ -2,20 +2,16 @@
 
 Once in a while we give co.up a touch up to help us all feel more at home and productive. The time has come again: **The next coworking hack day takes place on December 11/12 2015.**
 
-The hack day is a chance for all of us to work together to make the space a little better for everyone in it.
-Find here first ideas and feel free to add yours - no matter if they are of a technical, artistical or practical kind.
+The hack day is a chance for all of us to work together to make the space a little better for everyone in it. Have a look at other people's ideas or feel free to add yours - no matter if they are of technical, artistic or practical. We are looking forward to having a fun weekend with you!
 
-We are looking forward to join a fun-weekend with you.
+Please add your project ideas below by copying the template:
 
-Your co.up-team!
+#### &lt;Project Name&gt;
+* Name: &lt;your name&gt;
+* Project description: &lt;description&gt;
+* Needs: &lt;do you need any materials, people with skills, money for the project&gt;
 
-### Project
-
-#### shine bright like a diamond - new lighting
-* Name: Thilo & Conny
-* Project description: co.up needs to be lightened up. New LED lights shall brighten up the rooms.
-* Needs: We are looking for helping hands, which like to work with wood, LED lights, soldering irons and more. We will bring the material. You only need to bring your talent.
-* Has: Phillip (@viirus) has 4 or 5 ESP2866 wifi modules that he will bring. Can be used standalone (with 1 or 2 GPIOs) or with an arduino. http://www.esp8266.com
+---
 
 #### raise 5th floor drinks fridge
 * Name: Aleks
@@ -27,18 +23,6 @@ Your co.up-team!
 * Name: tba.
 * Project description: Well, everybody once in while has to use the bathroom. We thought, when something is babbling here, maybe it could be the sound of some nice music or sound pieces from nature like birds singing or the sound of the ocean. Also any other ideas are welcome to make the bathrooms a private zone where everybody feels comfortable at.
 * Needs: people, who are familiar with musikon or others, groundbreakings ideas and a plan for a simple realisation.
-
-#### attaching projector to ceiling in the 5th floor
-
-* Name: tba.
-* Project description: Like installed in the 3th floor already, we thought it could make things easier to do same at the 5th floor, too.
-* Needs: helpings hand with a strong drilling machine, people who are not afraid of drilling holes in the ceiling.
-
-#### standing desk
-
-* name: alex
-* Project description: I bought a standing desk a while ago, it's parts are in the upper meeting room. Time to assemble it.
-* Needs: sand paper, time.
 
 #### Refurbish lounge blackboard & make it a better information board
 
@@ -65,6 +49,29 @@ Your co.up-team!
   * [Shelves](http://www.obi.de/decom/product/Leimholz_Fichte_80_cm_x_30_cm_x_1%2C8_cm/4699591)
   * Screws, Wallplugs, Tools
 
+
+---
+
+#### Projects already completed at the last hack day, Sept 11-12 2015:
+
+#### shine bright like a diamond - new lighting
+* Name: Thilo & Conny
+* Project description: co.up needs to be lightened up. New LED lights shall brighten up the rooms.
+* Needs: We are looking for helping hands, which like to work with wood, LED lights, soldering irons and more. We will bring the material. You only need to bring your talent.
+* Has: Phillip (@viirus) has 4 or 5 ESP2866 wifi modules that he will bring. Can be used standalone (with 1 or 2 GPIOs) or with an arduino. http://www.esp8266.com
+
+#### attaching projector to ceiling in the 5th floor
+
+* Name: tba.
+* Project description: Like installed in the 3th floor already, we thought it could make things easier to do same at the 5th floor, too.
+* Needs: helpings hand with a strong drilling machine, people who are not afraid of drilling holes in the ceiling.
+
+#### standing desk
+
+* name: alex
+* Project description: I bought a standing desk a while ago, it's parts are in the upper meeting room. Time to assemble it.
+* Needs: sand paper, time.
+
 #### wifi/sound hardware mounts
 * Name: alex lang
 * Project description: on both floors, we have a whole lot of sound and network hardware. most of it is stuffed into the fuse cabinet or a shelf. i want to create custom, wall mounted cases where each piece of hardware has its dedicated, fixed place.
@@ -76,10 +83,3 @@ Your co.up-team!
 * Project description: Folding origami, learning about modular origami and easy origami for kids. For quite some time now I wanted to spend some time learning modular geometrical origami figures. They look really neat and can be used for decorative purposes.
 * Needs: Some space on a table. I'll bring some colourful folding papers. I source my instructions online.
 
----
-Please add your project ideas below by copying the template:
-
-#### &lt;Project Name&gt;
-* Name: &lt;your name&gt;
-* Project description: &lt;description&gt;
-* Needs: &lt;do you need any materials, people with skills, money for the project&gt;
