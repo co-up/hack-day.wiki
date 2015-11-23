@@ -13,6 +13,11 @@ Please add your project ideas below by copying the template:
 
 ---
 
+#### Clean-up kitchen 3rd floor
+•Name: Matthias (Veodin)
+•Project description: Cleaning the kitchen on the 3rd floor includes mopping inside the shelfs and sorting all the dishes. As a bonus we drink the booze from the fridge.
+•Needs: 120 minutes time, cloth & rag, high-threshold-of-disgust
+
 #### raise 5th floor drinks fridge
 * Name: Aleks
 * Project description: We all are not getting younger and getting lazy from time to time. So the idea came up to raise up the drinks fridge at the 5th floor to make it easier for everyone to grab a refreshing drink.
