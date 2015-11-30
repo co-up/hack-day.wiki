@@ -13,6 +13,26 @@ Please add your project ideas below by copying the template:
 
 ---
 
+#### Remove trash and free up emergency exit / 3rd floor
+* Name: ?
+* Project description: There are lots of broken furniture parts in the emergency exit area. Let's remove them!
+* Needs: Guidance from Aleks/Alex/Thilo on what can be thrown away. People to carry everything downstairs to the trash bins. If necessary: Someone with a car to drive stuff to the dump.
+
+#### Fresh paint for the walls / 3rd floor (Sunday, Dec 13)
+* Name: Lukasz K., ?
+* Project description: The walls in the 3rd floor are quite dirty, and the outline silhouettes are getting a bit dated. We want to give the room a fresh paint job!
+* Needs: Paint for the wall (need to figure out how many sqm), paint rollers, protective sheet, adhesive tape, at least 4 people to help
+
+#### Nice signs instead of ugly printouts / 3rd floor (Sunday, Dec 13)
+* Name: Kida, Kriesse
+* Project description: We want to replace existing DIN A 4 printouts, and add some new signs as well, to help people use the space and its equipment. E.g. the sign in the fridge that says "EUR 1,50". The new signs will be similar to the orange signs on the restroom doors, using co.up colors and fonts.
+* Needs: List of signs needed, final copy for signs, small budget for copyshop
+
+#### Big co.up logo on wall / 3rd floor (Sunday, Dec 13)
+* Name: Kriesse, Alex F.
+* Project description: When meetup visitors enter the 3rd floor, they are often confused whether they entered the right space, as all the see is a grey hallway and no sign that says co.up. We want to replace the whiteboard that you see when you enter with a logo.
+* Needs: paint for the wall (the logo will look better on a non-dirty-wall!), wooden logo, or wall sticker, or similar (cheap and pretty material to be researched)
+
 #### Clean-up kitchen 3rd floor
 * Name: Matthias (Veodin)
 * Project description: Cleaning the kitchen on the 3rd floor includes mopping inside the shelfs and sorting all the dishes. As a bonus we drink the booze from the fridge.
