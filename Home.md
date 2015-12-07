@@ -21,7 +21,7 @@ Please add your project ideas below by copying the template:
 #### Fresh paint for the walls / 3rd floor (Sunday, Dec 13)
 * Name: Lukasz K., ?
 * Project description: The walls in the 3rd floor are quite dirty, and the outline silhouettes are getting a bit dated. We want to give the room a fresh paint job!
-* Needs: Paint for the wall (need to figure out how many sqm), paint rollers, protective sheet, adhesive tape, at least 4 people to help
+* Needs: Paint for the wall (it’s very roughly 120 square meters of wall surface for the entire space, including the hallway and the kitchen, but not the bathrooms or any ceilings), paint rollers, protective sheet, adhesive tape, at least 4 people to help
 
 #### Nice signs instead of ugly printouts / 3rd floor (Sunday, Dec 13)
 * Name: Kida, Kriesse
