@@ -21,17 +21,17 @@ Please add your project ideas below by copying the template:
 #### Fresh paint for the walls / 3rd floor (Sunday, Dec 13)
 * Name: ?
 * Project description: The walls in the 3rd floor are quite dirty, and the outline silhouettes are getting a bit dated. We want to give the room a fresh paint job!
-* Needs: Paint for the wall (it’s very roughly 120 square meters of wall surface for the entire space, including the hallway and the kitchen, but not the bathrooms or any ceilings), paint rollers, protective sheet, adhesive tape, at least 4 people to help
+* Needs: Paint for the wall (it’s very roughly 120 square meters of wall surface for the entire space, including the hallway and the kitchen, but not the bathrooms or any ceilings), paint rollers, protective sheet, adhesive tape, ladder, poles. A little bit of white Lackfarbe for cable holders etc. At least 6 people to help (wear old clothes!).
+
+#### Big co.up logo on wall / 3rd floor (Sunday, Dec 13)
+* Name: Kriesse, Alex F., Kida
+* Project description: When meetup visitors enter the 3rd floor, they are often confused whether they entered the right space, as all the see is a grey hallway and no sign that says co.up. We want to paint the wall dark, add a big logo,  remove the whiteboard and the company sign that you see when you enter with a logo.
+* Needs: dark paint for the wall (the logo will look better on a non-dirty-wall!), orange paint for the dot in the logo, cutting knife, Kreppband, Silikon, Pinsel
 
 #### Nice signs instead of ugly printouts / 3rd floor (Sunday, Dec 13)
 * Name: Kida, Kriesse
 * Project description: We want to replace existing DIN A 4 printouts, and add some new signs as well, to help people use the space and its equipment. E.g. the sign in the fridge that says "EUR 1,50". The new signs will be similar to the orange signs on the restroom doors, using co.up colors and fonts.
 * Needs: List of signs needed, final copy for signs, small budget for copyshop
-
-#### Big co.up logo on wall / 3rd floor (Sunday, Dec 13)
-* Name: Kriesse, Alex F.
-* Project description: When meetup visitors enter the 3rd floor, they are often confused whether they entered the right space, as all the see is a grey hallway and no sign that says co.up. We want to replace the whiteboard that you see when you enter with a logo.
-* Needs: paint for the wall (the logo will look better on a non-dirty-wall!), wooden logo, or wall sticker, or similar (cheap and pretty material to be researched)
 
 #### Clean-up kitchen 3rd floor
 * Name: Matthias (Veodin)
@@ -107,4 +107,3 @@ Please add your project ideas below by copying the template:
 * Name: lukas rieder
 * Project description: Folding origami, learning about modular origami and easy origami for kids. For quite some time now I wanted to spend some time learning modular geometrical origami figures. They look really neat and can be used for decorative purposes.
 * Needs: Some space on a table. I'll bring some colourful folding papers. I source my instructions online.
-
